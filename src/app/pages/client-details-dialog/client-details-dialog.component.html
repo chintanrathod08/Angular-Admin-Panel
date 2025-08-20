@@ -1,0 +1,72 @@
+<h2 mat-dialog-title>Client Details</h2>
+
+<mat-dialog-content>
+  <div class="space-y-4">
+    <div>
+      <h3 class="text-[#6C757D] font-medium" >Client Name :</h3>
+      <p class="text-[#6777EF] mt-2">{{ client.clientName }}</p>
+    </div>
+    <hr  class="text-[#767676]"/>
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium" >Mobile :</h3>
+      <p class="mt-1.5 text-[#FF6959]">{{ client.mobile }}</p>
+    </div>
+    <hr  class="text-[#767676]"/>
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium">Email :</h3>
+      <p class="mt-1.5 text-[#4CAF50]" >{{ client.email }}</p>
+    </div>
+    <hr class="text-[#767676]"/>
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium">Company Name :</h3>
+      <p class="mt-1.5 text-[#F68C1F]">{{ client.companyName }}</p>
+    </div>
+    <hr  class="text-[#767676]"/>
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium">Contact Person :</h3>
+      <p class="mt-1.5" >{{ client.contactPerson }}</p>
+    </div>
+    <hr  class="text-[#767676]"/>
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium" >Status :</h3>
+      <p class="inline-block mt-1" [ngClass]="{
+        'text-[#2B8F61] bg-[#CEDED8] ' : client.status === 'Active',
+        'text-[#FC831D] bg-[#F0DDCE]' : client.status === 'Inactive'
+      }" style="padding: 6px 12px; border-radius: 8px; font-size: 0.875rem;" >
+      {{ client.status }}</p>
+    </div>
+    <hr  class="text-[#767676]"/>
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium" >Currency :</h3>
+      <p class="mt-1.5" >{{ client.currency }}</p>
+    </div>
+    <hr  class="text-[#767676]"/>
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium" >Billing Method :</h3>
+      <p class="mt-1.5" >{{ client.billingMethod }}</p>
+    </div>
+    <hr class="text-[#767676]" />
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium" >Address :</h3>
+      <p class="mt-1.5" >{{ client.address }}</p>
+    </div>
+    <hr class="text-[#767676]" />
+
+    <div>
+      <h3 class="text-[#6C757D] font-medium" >Note :</h3>
+      <p class="mt-1.5" >{{ client.note }}</p>
+    </div>
+  </div>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-button mat-dialog-close>Close</button>
+</mat-dialog-actions>

@@ -1,0 +1,383 @@
+{
+  "projects": [
+    {
+      "title": "HR Portal ",
+      "department": "Development",
+      "priority": "High",
+      "client": "Google Pvt. Ltd.",
+      "price": 5000,
+      "startDate": "2025-06-16",
+      "endDate": "2025-06-30",
+      "team": "Example 1",
+      "leader": "Paras sir",
+      "status": "Active",
+      "description": "xyz",
+      "progress": 0,
+      "id": 1
+    }
+  ],
+  "users": [
+    {
+      "name": "John Wick",
+      "email": "john@gmail.com",
+      "password": "john0803",
+      "role": "employee",
+      "id": 3
+    },
+    {
+      "name": "EliteInfotech",
+      "email": "elite@gmail.com",
+      "password": "123456",
+      "role": "admin",
+      "id": 5,
+      "image": ""
+    },
+    {
+      "name": "Micheal",
+      "email": "micheal@gmail.com",
+      "password": "m@123456",
+      "role": "employee",
+      "id": 6
+    },
+    {
+      "name": "Paras",
+      "email": "parashirani55@gmail.com",
+      "password": "99919012",
+      "role": "admin",
+      "id": 7
+    },
+    {
+      "name": "John",
+      "email": "john@gmail.com",
+      "password": "john@123",
+      "role": "employee",
+      "id": 8
+    },
+    {
+      "name": "Alexa Duo",
+      "email": "alex@gmail.com",
+      "password": "alex@123",
+      "role": "client",
+      "id": 9
+    }
+  ],
+  "employees": [
+    {
+      "firstName": "Chintan",
+      "lastName": "Rathod",
+      "gender": "Male",
+      "mobile": 9033159452,
+      "password": "chr@123",
+      "rePassword": "chr@123",
+      "department": "Engineering",
+      "designation": "Fron-End Developer",
+      "address": "Rajkot - 360002",
+      "email": "chintan@gmail.com",
+      "dob": "2025/06/01",
+      "education": "B.voc",
+      "joindate": "2025/06/16",
+      "skills": "Angular",
+      "experience": "2 - Month , Eliteinfotech ",
+      "location": "India",
+      "about": "NA",
+      "role": "employee",
+      "file": null,
+      "id": 1
+    },
+    {
+      "firstName": "John",
+      "lastName": "Wick",
+      "gender": "Male",
+      "mobile": 8000900010,
+      "password": "john@123",
+      "rePassword": "john@123",
+      "department": "Engineering",
+      "designation": "Full-Stack Developer",
+      "address": "New York - 2A0488, USA",
+      "email": "john@gmail.com",
+      "dob": "2025/06/04",
+      "education": "B-Tech",
+      "joindate": "2025/06/18",
+      "skills": "HTML",
+      "experience": "NA",
+      "location": "USA",
+      "about": "NA",
+      "role": "employee",
+      "file": null,
+      "id": 2
+    }
+  ],
+  "attendance": [
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-06-16",
+      "checkInTime": "4:20 PM",
+      "checkOutTime": "7:01 PM",
+      "totalWorkingHours": "01:41",
+      "id": 1
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-06-17",
+      "checkInTime": "10:15 AM",
+      "checkOutTime": "7:00 PM",
+      "totalWorkingHours": "07:45",
+      "id": 2
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-06-19",
+      "checkInTime": "10:18 AM",
+      "checkOutTime": "6:57 PM",
+      "totalWorkingHours": "07:39",
+      "id": 5
+    },
+    {
+      "employeeId": 2,
+      "employeename": "John Wick",
+      "date": "2025-06-19",
+      "checkInTime": "10:28 AM",
+      "checkOutTime": "6:57 PM",
+      "totalWorkingHours": "07:29",
+      "id": 6
+    },
+    {
+      "employeeId": 2,
+      "employeename": "John Wick",
+      "date": "2025-06-20",
+      "checkInTime": "10:17 AM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 8
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-06-23",
+      "checkInTime": "10:06 AM",
+      "checkOutTime": "6:56 PM",
+      "totalWorkingHours": "07:50",
+      "id": 9
+    },
+    {
+      "employeeId": 2,
+      "employeename": "John Wick",
+      "date": "2025-06-24",
+      "checkInTime": "10:56 AM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 11
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-06-25",
+      "checkInTime": "10:12 AM",
+      "checkOutTime": "6:34 PM",
+      "totalWorkingHours": "07:22",
+      "id": 12
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-06-30",
+      "checkInTime": "10:14 AM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 13
+    },
+    {
+      "employeeId": 2,
+      "employeename": "John Wick",
+      "date": "2025-06-30",
+      "checkInTime": "11:11 AM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 14
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-07-01",
+      "checkInTime": "10:21 AM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 15
+    },
+    {
+      "employeeId": 2,
+      "employeename": "John Wick",
+      "date": "2025-07-01",
+      "checkInTime": "10:22 AM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 16
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-07-02",
+      "checkInTime": "10:10 AM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 17
+    },
+    {
+      "employeeId": 2,
+      "employeename": "John Wick",
+      "date": "2025-07-02",
+      "checkInTime": "10:11 AM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 18
+    },
+    {
+      "employeeId": 5,
+      "employeename": "EliteInfotech",
+      "date": "2025-07-22",
+      "checkInTime": "2:57 PM",
+      "checkOutTime": "2:57 PM",
+      "totalWorkingHours": "00:00",
+      "id": 19
+    },
+    {
+      "employeeId": 5,
+      "employeename": "EliteInfotech",
+      "date": "2025-07-22",
+      "checkInTime": "2:57 PM",
+      "checkOutTime": "",
+      "totalWorkingHours": "",
+      "id": 20
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-07-22",
+      "checkInTime": "2:59 PM",
+      "checkOutTime": "2:59 PM",
+      "totalWorkingHours": "00:00",
+      "id": 21
+    },
+    {
+      "employeeId": 1,
+      "employeename": "Chintan Rathod",
+      "date": "2025-07-22",
+      "checkInTime": "2:59 PM",
+      "checkOutTime": "2:59 PM",
+      "totalWorkingHours": "00:00",
+      "id": 22
+    }
+  ],
+  "Tasks": [
+    {
+      "position": 1,
+      "id": 1,
+      "title": "HR Portal",
+      "priority": "Normal",
+      "taskdate": "2025-06-30T00:00:00.000Z",
+      "duedate": "2025-07-17T00:00:00.000Z",
+      "completed": true,
+      "assignedName": "Chintan Rathod",
+      "clientname": "Techlab",
+      "eventdetails": "HR Portal ",
+      "assignedTo": 1
+    },
+    {
+      "title": "Leave Features  ",
+      "assignedTo": 2,
+      "assignedName": "John Wick",
+      "clientname": "Google Pvt. Ltd.",
+      "priority": "High",
+      "taskdate": "2025-06-30",
+      "duedate": "2025-07-01",
+      "eventdetails": "In Hr Portal ",
+      "completed": null,
+      "id": 2
+    }
+  ],
+  "holidays": [
+    {
+      "holidayName": "15 August ",
+      "holidayDate": "2025-08-14T18:30:00.000Z",
+      "holidayDetails": "India's Independence Day",
+      "id": 1
+    },
+    {
+      "holidayName": "Janmashtami ",
+      "holidayDate": "2025-08-24T18:30:00.000Z",
+      "holidayDetails": "Janmashtami Celebration",
+      "id": 2
+    },
+    {
+      "holidayName": "Diwali",
+      "holidayDate": "2025-10-17T18:30:00.000Z",
+      "holidayDetails": "Diwali Celebration (New Year)",
+      "id": 3
+    },
+    {
+      "holidayName": "Dushera ",
+      "holidayDate": "2025-07-01T05:33:14.907Z",
+      "holidayDetails": "Dushera Celebration",
+      "id": 4
+    }
+  ],
+  "leave": [
+    {
+      "id": 1,
+      "employeeId": 1,
+      "employeeName": "Chintan Rathod",
+      "leaveType": "Earned Leave",
+      "leaveFrom": "2025-07-01T09:05:47.579Z",
+      "leaveTo": "2025-07-01T18:30:00.000Z",
+      "status": "Approved",
+      "reason": "testing",
+      "note": ""
+    }
+  ],
+  "client": [
+    {
+      "id": 1,
+      "clientName": "Alex Duo",
+      "mobile": 1584687534,
+      "email": "alex@gmail.com",
+      "companyName": "Fusion Infotech",
+      "currency": "Euro",
+      "billingMethod": "Hourly User",
+      "contactPerson": "Alex ",
+      "status": "Active",
+      "contractDocument": "PDF",
+      "address": "NY - USA",
+      "note": "New Client"
+    },
+    {
+      "id": 2,
+      "clientName": "John",
+      "mobile": 8999599,
+      "email": "john@gmail.com",
+      "companyName": "Wick",
+      "currency": "Dollar",
+      "billingMethod": "Monthly ",
+      "contactPerson": "john",
+      "status": "Active",
+      "contractDocument": "PDF",
+      "address": "LA - USA",
+      "note": "New client "
+    }
+  ],
+  "jobs": [
+    {
+      "jobTitle": "Front-End Web-developer Developer ",
+      "department": "Emngineering ",
+      "role": "Fornt-end developer ",
+      "jobType": "Full Time",
+      "vacancies": "2",
+      "status": "Open",
+      "datePosted": "2025-07-22T18:30:00.000Z",
+      "closeDate": "2025-07-30T18:30:00.000Z",
+      "id": 1
+    }
+  ]
+}

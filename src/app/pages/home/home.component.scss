@@ -1,0 +1,40 @@
+.sitting {
+    animation: sitting;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+
+@keyframes sitting {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(-7deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+
+.today-badge {
+  background-color: #ff4081;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  margin-left: 8px;
+}
+
+.holiday-details {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 0.875rem;
+  margin-top: 4px;
+}
+
+mat-icon[matListItemIcon] {
+  color: #3f51b5;
+}

@@ -1,0 +1,58 @@
+<form [formGroup]="data.form" (ngSubmit)="onSubmit()" class="w-auto h-[25rem] md:h-[28rem] p-4 md:p-6 overflow-auto">
+    <!-- Form Header -->
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-lg font-medium">Update Event Details</h2>
+        <div class="space-x-2">
+            <button mat-icon-button type="submit">
+                <mat-icon>save</mat-icon>
+            </button>
+            <button mat-icon-button type="button" (click)="onNoClick()">
+                <mat-icon>close</mat-icon>
+            </button>
+        </div>
+    </div>
+
+    <div class="w-full grid grid-cols-1 md:grid md:grid-cols-2 md:gap-5">
+        <!-- Title (Read-only) -->
+        <mat-form-field appearance="outline" class="w-full">
+            <mat-label>Title</mat-label>
+            <input matInput formControlName="title" readonly>
+        </mat-form-field>
+
+        <!-- Assigned Name (Read-only) -->
+        <mat-form-field appearance="outline" class="w-full">
+            <mat-label>Assign To</mat-label>
+            <input matInput [value]="data.currentAssignedName" readonly>
+        </mat-form-field>
+
+        <!-- Client Name (Read-only) -->
+        <mat-form-field appearance="outline" class="w-full">
+            <mat-label>Client Name</mat-label>
+            <input matInput formControlName="clientname" readonly>
+        </mat-form-field>
+
+        <!-- Priority (Read-only) -->
+        <mat-form-field appearance="outline" class="w-full">
+            <mat-label>Priority</mat-label>
+            <input matInput formControlName="priority" readonly>
+        </mat-form-field>
+
+        <!-- Task Date (Read-only) -->
+        <mat-form-field appearance="outline" class="w-full">
+            <mat-label>Task Date</mat-label>
+            <input matInput formControlName="taskdate" readonly>
+        </mat-form-field>
+
+        <!-- Due Date (Read-only) -->
+        <mat-form-field appearance="outline" class="w-full">
+            <mat-label>Due Date</mat-label>
+            <input matInput formControlName="duedate" readonly>
+        </mat-form-field>
+    </div>
+
+    <!-- Event Details (Editable) -->
+    <mat-form-field appearance="outline" class="w-full mt-2">
+        <mat-label>Event Details</mat-label>
+        <textarea matInput rows="4" formControlName="eventdetails"></textarea>
+    </mat-form-field>
+</form>

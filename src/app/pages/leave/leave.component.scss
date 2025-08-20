@@ -1,0 +1,37 @@
+/* Add this to your component's styles */
+::ng-deep .approved-status {
+  padding: 0.5rem;
+  color: #2B8F61;
+  background-color: #CEDED8;
+  border-radius: 0.375rem;
+}
+
+::ng-deep .pending-status {
+  padding: 0.5rem;
+  color: #6F42C1;
+  background-color: #DBD4E8;
+  border-radius: 0.375rem;
+}
+
+::ng-deep .rejected-status {
+  padding: 0.5rem;
+  color: #FC831D;
+  background-color: #F0DDCE;
+  border-radius: 0.375rem;
+}
+
+.mat-row {
+  &:hover {
+    background-color: rgba(135, 134, 134, 0.04);
+  }
+}
+
+#paginator{
+  background-color: #DAE1F3
+}
+
+::ng-deep .mat-paginator {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+}

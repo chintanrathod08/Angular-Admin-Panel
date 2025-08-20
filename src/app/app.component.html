@@ -1,0 +1,229 @@
+<!-- Layout shown when NOT on login/signup -->
+<section class="w-full h-[100vh] flex flex-col" *ngIf="showLayout">
+  <app-header (sidebarToggle)="sidenav.toggle()"></app-header>
+
+  <mat-drawer-container class="example-container" autosize>
+
+    <mat-drawer #drawer class="example-sidenav" [mode]="drawerMode" [opened]="isSideOpen"
+      [style.width]="drawerMode === 'over' ? '100%' : '15%'" style="border-radius: 0px;">
+      <div class="bg-white h-full">
+        <mat-nav-list role="list">
+
+          <!-- Role Display -->
+          <div class="px-4 py-5 flex flex-col items-center gap-2 border-b border-gray-200 cursor-pointer">
+            <div class="w-full flex flex-col items-center py-4 relative group cursor-pointer">
+              <label *ngIf="role === 'employee'" for="profileImageInput"
+                class="relative w-20 h-20 rounded-full overflow-hidden border border-gray-300 group-hover:opacity-80">
+                <img [src]="profileImageUrl || defaultImageUrl" alt="Profile" class="w-full h-full object-cover" />
+                <div
+                  class="absolute inset-0 flex justify-center items-center bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 transition duration-200">
+                  <mat-icon class="text-white">edit</mat-icon>
+                </div>
+              </label>
+
+              <div *ngIf="role === 'admin'"
+                class="relative w-20 h-20 rounded-full overflow-hidden border border-gray-300">
+                <img [src]="profileImageUrl || defaultImageUrl" alt="Profile" class="w-full h-full object-cover" />
+              </div>
+
+              <input *ngIf="role === 'employee'" type="file" id="profileImageInput" accept="image/*"
+                (change)="onImageSelected($event)" hidden />
+            </div>
+
+            <div class="text-md font-semibold text-[#6777EF] capitalize">{{ username }}</div>
+            <div class="text-xs text-[#888] capitalize">{{ role }}</div>
+          </div>
+
+          <!-- Dashboard -->
+          <mat-list-item class="px-3 nav-item">
+            <a routerLink="/home" class="flex items-center gap-3 text-[#767676]" (click)="closeSidebarOnNavigation()">
+              <mat-icon>home</mat-icon>
+              <span>Dashboard</span>
+            </a>
+          </mat-list-item>
+
+          <!-- Projects (Admin Only) -->
+          <ng-container *ngIf="role === 'admin'">
+            <mat-list-item class="px-3 cursor-pointer" (click)="toggleProjectMenu()">
+              <div class="flex items-center justify-between w-full text-[#767676]">
+                <div class="flex items-center gap-3">
+                  <mat-icon>call_to_action</mat-icon>
+                  <span>Projects</span>
+                </div>
+                <mat-icon>{{ isProjectMenuOpen ? 'expand_less' : 'expand_more' }}</mat-icon>
+              </div>
+            </mat-list-item>
+
+            <ng-container *ngIf="isProjectMenuOpen">
+              <mat-list-item class="nav-item">
+                <div class="ml-6 w-full">
+                  <a routerLink="/addproject" (click)="closeSidebarOnNavigation()"
+                    class="flex items-center gap-2 text-sm text-[#888]">
+                    <mat-icon class="text-[18px]">create_new_folder</mat-icon>
+                    <span>Add Project</span>
+                  </a>
+                </div>
+              </mat-list-item>
+
+              <mat-list-item class="nav-item">
+                <div class="ml-6 w-full">
+                  <a routerLink="/allproject" (click)="closeSidebarOnNavigation()"
+                    class="flex items-center gap-2 text-sm text-[#888]">
+                    <mat-icon class="text-[18px]">folder</mat-icon>
+                    <span>All Projects</span>
+                  </a>
+                </div>
+              </mat-list-item>
+
+              <mat-list-item class="nav-item">
+                <div class="ml-6 w-full">
+                  <a routerLink="/estimate" (click)="closeSidebarOnNavigation()"
+                    class="flex items-center gap-2 text-sm text-[#888]">
+                    <mat-icon class="text-[18px]">library_books</mat-icon>
+                    <span>Estimate</span>
+                  </a>
+                </div>
+              </mat-list-item>
+            </ng-container>
+          </ng-container>
+
+          <!-- Projects (Employee Only) -->
+          <ng-container *ngIf="role === 'employee'">
+            <mat-list-item class="px-3 nav-item">
+              <a routerLink="/allproject" (click)="closeSidebarOnNavigation()"
+                class="flex items-center gap-3 text-[#767676]">
+                <mat-icon>folder</mat-icon>
+                <span>All Projects</span>
+              </a>
+            </mat-list-item>
+          </ng-container>
+
+          <!-- Employee Section (Admin Only) -->
+          <ng-container *ngIf="role === 'admin'">
+            <mat-list-item class="px-3 cursor-pointer" (click)="toggleEmployeeMenu()">
+              <div class="flex items-center justify-between w-full text-[#767676]">
+                <div class="flex items-center gap-3">
+                  <mat-icon>group</mat-icon>
+                  <span>Employee</span>
+                </div>
+                <mat-icon>{{ isEmployeeMenuOpen ? 'expand_less' : 'expand_more' }}</mat-icon>
+              </div>
+            </mat-list-item>
+
+            <ng-container *ngIf="isEmployeeMenuOpen">
+              <mat-list-item class="nav-item">
+                <div class="ml-6 w-full">
+                  <a routerLink="/addemployee" (click)="closeSidebarOnNavigation()"
+                    class="flex items-center gap-2 text-sm text-[#888]">
+                    <mat-icon class="text-[18px]">group_add</mat-icon>
+                    <span>Add Employee</span>
+                  </a>
+                </div>
+              </mat-list-item>
+
+              <mat-list-item class="nav-item">
+                <div class="ml-6 w-full">
+                  <a routerLink="/allemployee" (click)="closeSidebarOnNavigation()"
+                    class="flex items-center gap-2 text-sm text-[#888]">
+                    <mat-icon class="text-[18px]">groups</mat-icon>
+                    <span>All Employees</span>
+                  </a>
+                </div>
+              </mat-list-item>
+            </ng-container>
+          </ng-container>
+
+          <!-- Attendance (Both Roles) -->
+          <mat-list-item class="px-3 nav-item">
+            <a routerLink="/attendance" (click)="closeSidebarOnNavigation()"
+              class="flex items-center gap-3 text-[#767676]">
+              <mat-icon>border_color</mat-icon>
+              <span>Attendance</span>
+            </a>
+          </mat-list-item>
+
+          <!-- Task (Admin only) -->
+          <ng-container *ngIf="role === 'admin'">
+            <mat-list-item class="px-3 nav-item">
+              <a routerLink="/task" (click)="closeSidebarOnNavigation()" class="flex items-center gap-3 text-[#767676]">
+                <mat-icon>check_circle</mat-icon>
+                <span>Task</span>
+              </a>
+            </mat-list-item>
+          </ng-container>
+
+          <!-- My Task (Employee only) -->
+          <ng-container *ngIf="role === 'employee'">
+            <mat-list-item class="px-3 nav-item">
+              <a routerLink="/mytask" (click)="closeSidebarOnNavigation()"
+                class="flex items-center gap-3 text-[#767676]">
+                <mat-icon>list_alt</mat-icon>
+                <span>My Tasks</span>
+              </a>
+            </mat-list-item>
+          </ng-container>
+
+          <!-- Holidays -->
+          <ng-container *ngIf="role === 'admin'" >
+            <mat-list-item class="px-3 nav-item">
+              <a routerLink="/holidays" (click)="closeSidebarOnNavigation()"
+                class="flex items-center gap-3 text-[#767676]">
+                <mat-icon> local_cafe</mat-icon>
+                <span>Holidays</span>
+              </a>
+            </mat-list-item>
+          </ng-container>
+
+          <!-- Leave -->
+          <ng-container *ngIf="role === 'admin'">
+            <mat-list-item class="px-3 nav-item">
+              <a routerLink="/leave" (click)="closeSidebarOnNavigation()" class="flex items-center gap-3 text-[#767676]">
+                <mat-icon> insert_chart</mat-icon>
+                <span>All Leaves</span>
+              </a>
+            </mat-list-item>
+          </ng-container>          
+
+          <!-- myleave -->
+           <ng-container *ngIf="role === 'employee'">
+            <mat-list-item class="px-3 nav-item">
+              <a routerLink="/myleave" (click)="closeSidebarOnNavigation()" class="flex items-center gap-3 text-[#767676]">
+                <mat-icon>assignment</mat-icon>
+                <span>My Leaves</span>
+              </a>
+            </mat-list-item>
+          </ng-container>
+
+          <!-- client -->
+          <ng-container *ngIf="role === 'admin'">
+            <mat-list-item class="px-3 nav-item">
+              <a routerLink="/client" (click)="closeSidebarOnNavigation()" class="flex items-center gap-3 text-[#767676]">
+                <mat-icon>account_box</mat-icon>
+                <span>Clients</span>
+              </a>
+            </mat-list-item>
+          </ng-container>
+
+          <!-- Attendance (Both Roles) -->
+          <mat-list-item class="px-3 nav-item">
+            <a routerLink="/jobs" (click)="closeSidebarOnNavigation()"
+              class="flex items-center gap-3 text-[#767676]">
+              <mat-icon>work</mat-icon>
+              <span>Jobs</span>
+            </a>
+          </mat-list-item>
+
+        </mat-nav-list>
+      </div>
+    </mat-drawer>
+
+    <mat-drawer-content>
+      <router-outlet></router-outlet>
+    </mat-drawer-content>
+  </mat-drawer-container>
+</section>
+
+<!-- Login/Signup Layout -->
+<section *ngIf="!showLayout" class="w-full h-screen">
+  <router-outlet></router-outlet>
+</section>
